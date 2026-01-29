@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DeepFakeReport>
+	<Image>images.jpeg</Image>
+	<FinalVerdict>
+		<Label>Fake</Label>
+		<AvgConfidence>28.57</AvgConfidence>
+	</FinalVerdict>
+	<Models>
+		<ResNet50>
+			<Label>FAKE</Label>
+			<Confidence>4.95</Confidence>
+		</ResNet50>
+		<EfficientNetB4>
+			<Label>REAL</Label>
+			<Confidence>45.22</Confidence>
+		</EfficientNetB4>
+		<InceptionV3>
+			<Label>FAKE</Label>
+			<Confidence>18.99</Confidence>
+		</InceptionV3>
+		<MobileNetV2>
+			<Label>FAKE</Label>
+			<Confidence>33.3</Confidence>
+		</MobileNetV2>
+		<Xception>
+			<Label>FAKE</Label>
+			<Confidence>40.4</Confidence>
+		</Xception>
+	</Models>
+</DeepFakeReport>
